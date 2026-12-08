@@ -3,177 +3,80 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Muhammad Abdullahi — PhD researcher in Computational Mathematics.">
-  <title>Muhammad Abdullahi | Computational Mathematics</title>
+  <title>Muhammad Abdullahi</title>
   <style>
-    :root { --navy:#142d4e; --blue:#1769aa; --light:#f5f7fa; --line:#dce4ed; }
+    :root { --blue:#173f72; --line:#dfe7ef; --bg:#f4f6f8; }
     * { box-sizing:border-box; }
-    html { scroll-behavior:smooth; }
-    body { margin:0; font-family:Arial,Helvetica,sans-serif; line-height:1.65; color:#333; background:var(--light); }
-    header { background:var(--navy); color:#fff; text-align:center; padding:48px 20px 32px; }
-    header h1 { margin:0 0 6px; font-size:38px; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; color:#253244; background:var(--bg); line-height:1.6; }
+    header { background:var(--blue); color:#fff; text-align:center; padding:38px 20px; }
+    header h1 { margin:0 0 6px; }
     header p { margin:4px 0; }
-    .profile-links { margin-top:14px; }
-    .profile-links a { color:#d9ebff; margin:0 8px; text-decoration:none; border-bottom:1px dashed #d9ebff; }
-    .profile-links a:hover { color:#fff; }
-    nav { position:sticky; top:0; z-index:10; background:#0d2038; text-align:center; padding:12px 8px; }
-    nav a { display:inline-block; color:#e0e9f5; margin:4px 8px; text-decoration:none; font-size:14px; }
-    nav a:hover { text-decoration:underline; }
-    main { max-width:1000px; margin:32px auto; padding:0 20px; }
-    section { background:#fff; border-radius:10px; padding:28px 32px; margin-bottom:24px; box-shadow:0 2px 12px rgba(0,0,0,.06); }
-    h2 { margin:0 0 16px; padding-bottom:8px; color:var(--navy); border-bottom:2px solid var(--line); }
-    h3 { color:#1e3a5f; margin:18px 0 6px; }
-    a { color:var(--blue); text-decoration:none; }
-    a:hover { text-decoration:underline; }
-    ul, ol { margin:8px 0 12px; padding-left:22px; }
-    li { margin-bottom:7px; }
-    .tag { display:inline-block; margin:3px 5px 3px 0; padding:2px 11px; border-radius:14px; background:#e8eef6; color:var(--navy); font-size:13px; }
-    .item { margin-bottom:20px; }
-    .item-header { display:flex; justify-content:space-between; gap:20px; }
-    .item-header strong { color:#142d4e; }
-    .period { color:#666; white-space:nowrap; }
-    .sub { color:#555; margin-bottom:6px; }
-    .publication { margin-bottom:12px; }
-    .doi { display:inline-block; margin-left:4px; padding:0 7px; border-radius:10px; background:#eef4fb; font-size:12px; white-space:nowrap; }
-    .contact-grid { display:flex; flex-wrap:wrap; gap:12px 30px; }
-    footer { text-align:center; padding:20px; color:#666; }
-    @media(max-width:650px) {
-      header h1 { font-size:28px; }
-      section { padding:20px 18px; }
-      .item-header { display:block; }
-      .period { display:block; margin-top:2px; }
-      nav a { margin:3px 5px; }
-    }
+    header a { color:#dbeaff; text-decoration:none; margin:0 7px; }
+    main { max-width:900px; margin:28px auto; padding:0 18px; }
+    section { background:#fff; border:1px solid #edf0f3; border-radius:8px; padding:22px 26px; margin-bottom:16px; }
+    h2 { margin:0 0 12px; padding-bottom:7px; border-bottom:1px solid var(--line); color:var(--blue); font-size:21px; }
+    p { margin:8px 0; }
+    ul, ol { margin:8px 0 0; padding-left:21px; }
+    li { margin:7px 0; }
+    a { color:#1769aa; }
+    .date { color:#687487; float:right; }
+    @media (max-width:600px) { .date { float:none; display:block; } section { padding:18px; } }
   </style>
 </head>
 <body>
 <header>
   <h1>Muhammad Abdullahi</h1>
-  <p>PhD Researcher in Computational Mathematics</p>
-  <p>Central South University, Changsha, Hunan, P.R. China</p>
-  <div class="profile-links">
-    <a href="https://scholar.google.com/citations?user=QYw4qLcAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
-    <a href="https://www.researchgate.net/profile/Muhammad-Abdullahi-18" target="_blank" rel="noopener">ResearchGate</a>
-    <a href="https://www.webofscience.com/wos/author/record/IZE-9053-2023" target="_blank" rel="noopener">Web of Science</a>
+  <p>PhD Researcher in Computational Mathematics — Central South University</p>
+  <p>
+    <a href="https://scholar.google.com/citations?user=QYw4qLcAAAAJ&hl=en">Google Scholar</a>
     <a href="mailto:4.msabdullahi@gmail.com">Email</a>
-  </div>
+  </p>
 </header>
 
-<nav aria-label="Main navigation">
-  <a href="#about">About</a>
-  <a href="#education">Education</a>
-  <a href="#research">Research</a>
-  <a href="#publications">Publications</a>
-  <a href="#experience">Experience</a>
-  <a href="#teaching">Teaching</a>
-  <a href="#service">Service</a>
-  <a href="#contact">Contact</a>
-</nav>
-
 <main>
-  <section id="about">
-    <h2>About</h2>
-    <p>I am a PhD researcher in Computational Mathematics at Central South University (CSU), Changsha, China, and an Assistant Lecturer in the Department of Mathematics at Sule Lamido University Kafin Hausa (SLUK), Nigeria.</p>
-    <p>My research develops and analyzes accelerated iterative algorithms for numerical optimization, nonsmooth and nonconvex optimization, monotone operator theory, derivative-free methods, conjugate-gradient methods, signal processing, image recovery, and machine learning. I implement algorithms in MATLAB and Python and evaluate them on large-scale benchmark problems.</p>
+  <section>
+    <h2>Profile</h2>
+    <p>Researcher in numerical optimization, nonlinear equations, derivative-free methods, and image and signal recovery. Experience with MATLAB and Python.</p>
   </section>
 
-  <section id="education">
+  <section>
     <h2>Education</h2>
-    <div class="item">
-      <div class="item-header"><strong>PhD in Computational Mathematics</strong><span class="period">2023 – Present</span></div>
-      <div class="sub">Central South University, Changsha, China</div>
-    </div>
-    <div class="item">
-      <div class="item-header"><strong>M.S. in Applied Mathematics</strong><span class="period">2020 – 2023</span></div>
-      <div class="sub">Central South University, Changsha, China</div>
-    </div>
-    <div class="item">
-      <div class="item-header"><strong>B.Sc. in Mathematics</strong><span class="period">2014 – 2018</span></div>
-      <div class="sub">Sule Lamido University Kafin Hausa, Nigeria</div>
-    </div>
+    <p><strong>PhD, Computational Mathematics</strong><span class="date">2023–Present</span><br>Central South University, China</p>
+    <p><strong>M.S., Applied Mathematics</strong><span class="date">2020–2023</span><br>Central South University, China</p>
+    <p><strong>B.Sc., Mathematics</strong><span class="date">2014–2018</span><br>Sule Lamido University Kafin Hausa, Nigeria</p>
   </section>
 
-  <section id="research">
+  <section>
     <h2>Research Interests</h2>
-    <div>
-      <span class="tag">Numerical Optimization</span>
-      <span class="tag">Monotone Operator Theory</span>
-      <span class="tag">Derivative-Free Methods</span>
-      <span class="tag">Conjugate-Gradient Methods</span>
-      <span class="tag">Image and Signal Recovery</span>
-      <span class="tag">Machine Learning</span>
-      <span class="tag">Nonsmooth and Nonconvex Optimization</span>
-      <span class="tag">Primal-Dual Splitting Algorithms</span>
-      <span class="tag">Large-Scale Nonlinear Equations</span>
-    </div>
-  </section>
-
-  <section id="publications">
-    <h2>Selected Journal Publications</h2>
-    <ol>
-      <li class="publication"><strong>Abdullahi, M.</strong>, Sarkinbai, M. S., Abubakar, A. B., Al-Yaari, A., &amp; Siamakani, S. Y. M. (2026). A two-term hybrid method with restart strategy for signal processing and image recovery. <em>Scientific Reports</em>. <a class="doi" href="https://doi.org/10.1038/s41598-026-55185-6" target="_blank" rel="noopener">DOI</a></li>
-      <li class="publication">Al-Yaari, A., Deng, Y., &amp; <strong>Abdullahi, M.</strong> (2026). Generative latent optimization with variational regularization for high-quality image synthesis and inverse problems. <em>International Journal of Computer Mathematics</em>. <a class="doi" href="https://doi.org/10.1080/00207160.2026.2680210" target="_blank" rel="noopener">DOI</a></li>
-      <li class="publication">Sarkinbai, M. S., <strong>Abdullahi, M.</strong>, Abubakar, A. B., &amp; Siamakani, S. Y. M. (2026). A modified restart strategy for a derivative-free projection method for monotone equations. <em>Results in Control and Optimization</em>. <a class="doi" href="https://doi.org/10.1016/j.rico.2026.100733" target="_blank" rel="noopener">DOI</a></li>
-      <li class="publication"><strong>Abdullahi, M.</strong>, Saleh, M. A., Siamakani, S. Y. M., et al. (2026). An inertial three-term conjugate gradient projection method with applications. <em>Journal of Mathematics</em>. <a class="doi" href="https://doi.org/10.1155/jom/5663059" target="_blank" rel="noopener">DOI</a></li>
-      <li class="publication"><strong>Abdullahi, M.</strong>, Halilu, A. S., &amp; Muhammed, A. M. (2026). Accelerated double step-length method for monotone nonlinear equations with convex constraints. <em>AIMS Mathematics</em>. <a class="doi" href="https://www.aimspress.com/article/doi/10.3934/math.2026448" target="_blank" rel="noopener">DOI</a></li>
-      <li class="publication"><strong>Abdullahi, M.</strong>, Pan, K., Halilu, A. S., Abubakar, A. B., Tunde, T. A., &amp; Al-Yaari, A. (2026). A new spectral conjugate gradient method for convex constrained monotone nonlinear equations. <em>Japan Journal of Industrial and Applied Mathematics</em>. <a class="doi" href="https://doi.org/10.1007/s13160-026-00778-x" target="_blank" rel="noopener">DOI</a></li>
-      <li class="publication"><strong>Abdullahi, M.</strong>, Al-Yaari, A., Pan, K., Abubakar, A. B., &amp; Halilu, A. S. (2026). An inertial double-step-length method for constrained nonlinear equations. <em>Computational and Applied Mathematics</em>. <a class="doi" href="https://link.springer.com/article/10.1007/s40314-026-03748-8" target="_blank" rel="noopener">DOI</a></li>
-      <li class="publication"><strong>Abdullahi, M.</strong>, Al-Yaari, A., Abubakar, A. B., Halilu, A. S., &amp; Muhammed, A. M. (2025). An effective double-direction method for solving convex-constrained nonlinear equations. <em>AIMS Mathematics</em>. <a class="doi" href="https://www.aimspress.com/article/doi/10.3934/math.20251273" target="_blank" rel="noopener">DOI</a></li>
-      <li class="publication"><strong>Abdullahi, M.</strong>, Pan, K., Halilu, A. S., &amp; Abubakar, A. B. (2025). An accelerated derivative-free method using the Picard–Krasnoselskii iterative process. <em>International Journal of Computer Mathematics</em>. <a class="doi" href="https://doi.org/10.1080/00207160.2025.2593933" target="_blank" rel="noopener">DOI</a></li>
-      <li class="publication"><strong>Abdullahi, M.</strong>, Pan, K., Halilu, A. S., Abubakar, A. B., &amp; Zakari, F. I. (2025). Two accelerated double-direction methods for convex-constrained nonlinear equations. <em>Numerical Algorithms</em>. <a class="doi" href="https://doi.org/10.1007/s11075-025-02242-2" target="_blank" rel="noopener">DOI</a></li>
-      <li class="publication"><strong>Abdullahi, M.</strong>, Halilu, A. S., Pan, K., &amp; Abubakar, A. B. (2025). Two double-direction methods for convex-constrained nonlinear monotone equations with image recovery applications. <em>Communications in Nonlinear Science and Numerical Simulation</em>. <a class="doi" href="https://doi.org/10.1016/j.cnsns.2025.109315" target="_blank" rel="noopener">DOI</a></li>
-      <li class="publication">Abbass, G., Chen, H., <strong>Abdullahi, M.</strong>, Halilu, A. S., &amp; Ahmed, M. (2025). Hybrid accelerated double step-length approach for convex constrained nonlinear monotone equations. <em>IMA Journal of Applied Mathematics</em>. <a class="doi" href="https://doi.org/10.1093/imamat/hxaf009" target="_blank" rel="noopener">DOI</a></li>
-      <li class="publication">Ebenezer, N., <strong>Abdullahi, M.</strong>, &amp; Halilu, A. S. (2024). Modification of a conjugate gradient approach for convex-constrained nonlinear monotone equations. <em>Communications in Nonlinear Science and Numerical Simulation</em>. <a class="doi" href="https://doi.org/10.1016/j.cnsns.2024.108079" target="_blank" rel="noopener">DOI</a></li>
-      <li class="publication">Abubakar, A. B., Ibrahim, A. H., <strong>Abdullahi, M.</strong>, Aphane, M., &amp; Jiawei, C. (2024). A sufficient descent LS-PRP-BFGS-like method for nonlinear monotone equations. <em>Numerical Algorithms</em>. <a class="doi" href="https://doi.org/10.1007/s11075-023-01673-z" target="_blank" rel="noopener">DOI</a></li>
-      <li class="publication"><strong>Abdullahi, M.</strong>, Abubakar, A. B., &amp; Salihu, S. B. (2023). Global convergence via modified self-adaptive approach for constrained monotone nonlinear equations. <em>RAIRO-Operations Research</em>. <a class="doi" href="https://doi.org/10.1051/ro/2023099" target="_blank" rel="noopener">DOI</a></li>
-      <li class="publication"><strong>Abdullahi, M.</strong>, Abubakar, A. B., &amp; Muangchoo, K. (2023). Modified three-term derivative-free projection method for nonlinear monotone equations. <em>Numerical Algorithms</em>. <a class="doi" href="https://doi.org/10.1007/s11075-023-01616-8" target="_blank" rel="noopener">DOI</a></li>
-      <li class="publication"><strong>Abdullahi, M.</strong>, Abubakar, A. B., Feng, Y., &amp; Liu, J. (2023). Comment on “A derivative-free iterative method for nonlinear monotone equations with convex constraints”. <em>Numerical Algorithms</em>. <a class="doi" href="https://doi.org/10.1007/s11075-023-01546-5" target="_blank" rel="noopener">DOI</a></li>
-    </ol>
-    <p><a href="https://scholar.google.com/citations?user=QYw4qLcAAAAJ&hl=en" target="_blank" rel="noopener">View the complete publication list on Google Scholar</a></p>
-  </section>
-
-  <section id="experience">
-    <h2>Research Experience</h2>
-    <div class="item">
-      <div class="item-header"><strong>Doctoral Researcher, School of Mathematics and Statistics</strong><span class="period">2025 – Present</span></div>
-      <div class="sub">Central South University · Supervisor: Prof. Hebai Chen</div>
-      <ul><li>Research in numerical optimization, nonsmooth optimization, and primal-dual splitting algorithms.</li><li>Development and convergence analysis of accelerated iterative algorithms.</li><li>Implementation in MATLAB and Python for large-scale numerical experiments.</li></ul>
-    </div>
-    <div class="item">
-      <div class="item-header"><strong>Research Assistant, Centre for High Performance Computing</strong><span class="period">2020 – 2023</span></div>
-      <div class="sub">Central South University</div>
-      <ul><li>Established convergence properties and sufficient descent conditions for optimization algorithms.</li><li>Performed large-scale numerical experiments and applications using high-performance computing.</li></ul>
-    </div>
-  </section>
-
-  <section id="teaching">
-    <h2>Teaching Experience</h2>
-    <div class="item">
-      <div class="item-header"><strong>Assistant Lecturer</strong><span class="period">2019 – Present</span></div>
-      <div class="sub">Sule Lamido University Kafin Hausa, Nigeria</div>
-      <p>Tutoring and instruction in Calculus I, Calculus II, and Algebra; preparation of materials; grading; and student assessment support.</p>
-    </div>
-  </section>
-
-  <section id="service">
-    <h2>Academic Service</h2>
     <ul>
-      <li>Reviewer for <em>Franklin Open</em>, Elsevier.</li>
-      <li>Reviewer for <em>Systems and Soft Computing</em>, Elsevier.</li>
-      <li>Reviewer for <em>Applied Soft Computing</em>, Elsevier.</li>
-      <li>Reviewer for <em>Scientific African</em>, Elsevier.</li>
+      <li>Numerical optimization</li>
+      <li>Derivative-free and conjugate-gradient methods</li>
+      <li>Monotone nonlinear equations</li>
+      <li>Image and signal recovery</li>
     </ul>
   </section>
 
-  <section id="contact">
+  <section>
+    <h2>Selected Publications</h2>
+    <ol>
+      <li>Abdullahi, M. et al. (2026). A two-term hybrid method with restart strategy for signal processing and image recovery. <em>Scientific Reports</em>. <a href="https://doi.org/10.1038/s41598-026-55185-6">DOI</a></li>
+      <li>Al-Yaari, A., Deng, Y., &amp; Abdullahi, M. (2026). Generative latent optimization for image synthesis and inverse problems. <em>International Journal of Computer Mathematics</em>. <a href="https://doi.org/10.1080/00207160.2026.2680210">DOI</a></li>
+      <li>Abdullahi, M., Pan, K., Halilu, A. S., Abubakar, A. B., &amp; Zakari, F. I. (2025). Two accelerated double-direction methods for nonlinear equations. <em>Numerical Algorithms</em>. <a href="https://doi.org/10.1007/s11075-025-02242-2">DOI</a></li>
+      <li>Abdullahi, M., Halilu, A. S., Pan, K., &amp; Abubakar, A. B. (2025). Two double-direction methods with image recovery applications. <em>Communications in Nonlinear Science and Numerical Simulation</em>. <a href="https://doi.org/10.1016/j.cnsns.2025.109315">DOI</a></li>
+      <li>Ebenezer, N., Abdullahi, M., &amp; Halilu, A. S. (2024). Modification of a conjugate gradient approach for nonlinear monotone equations. <em>Communications in Nonlinear Science and Numerical Simulation</em>. <a href="https://doi.org/10.1016/j.cnsns.2024.108079">DOI</a></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <p><strong>Doctoral Researcher</strong><span class="date">2025–Present</span><br>School of Mathematics and Statistics, Central South University</p>
+    <p><strong>Assistant Lecturer</strong><span class="date">2019–Present</span><br>Department of Mathematics, Sule Lamido University Kafin Hausa</p>
+  </section>
+
+  <section>
     <h2>Contact</h2>
-    <div class="contact-grid">
-      <div><strong>Email:</strong> <a href="mailto:4.msabdullahi@gmail.com">4.msabdullahi@gmail.com</a></div>
-      <div><strong>Affiliation:</strong> Central South University, Changsha, China</div>
-    </div>
+    <p>Email: <a href="mailto:4.msabdullahi@gmail.com">4.msabdullahi@gmail.com</a></p>
   </section>
 </main>
-
-<footer>&copy; 2026 Muhammad Abdullahi</footer>
 </body>
 </html>
